@@ -7,18 +7,36 @@ Deux skills Bob :
 
 ## Installation
 
+L'installation se lance depuis un terminal (macOS) ou une invite de commandes / PowerShell (Windows). Les commandes ci-dessous se tapent donc dans cette fenêtre, pas dans Bob.
+
 ### macOS
+
+1. Ouvrez l'application **Terminal** (Cmd + Espace, tapez « Terminal », Entrée).
+2. Récupérez le dépôt et lancez l'installation :
 ```bash
+git clone https://github.com/missoulghane/ibm-lunch-expanses-cm-toqla
+cd ibm-lunch-expanses-cm-toqla
 chmod +x install.sh
 ./install.sh
 ```
+Si `git` n'est pas installé, macOS propose de l'installer. Vous pouvez aussi télécharger le dépôt en ZIP depuis GitHub (Code > Download ZIP), le décompresser, puis faire `cd` dans le dossier obtenu.
+
 Node.js (>= 20) et Google Chrome sont installés s'ils manquent : via Homebrew si présent, sinon téléchargement depuis nodejs.org / google.com avec vérification (SHA-256 pour Node, signature pour Chrome). Chrome peut demander votre mot de passe administrateur.
 
 ### Windows 10 / 11
+
+1. Ouvrez **PowerShell** ou l'**Invite de commandes (cmd)** (touche Windows, tapez « PowerShell » ou « cmd », Entrée). Un compte administrateur n'est pas nécessaire.
+2. Récupérez le dépôt et lancez l'installation :
 ```powershell
+git clone https://github.com/missoulghane/ibm-lunch-expanses-cm-toqla
+cd ibm-lunch-expanses-cm-toqla
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
+Si `git` n'est pas installé, téléchargez le dépôt en ZIP depuis GitHub (Code > Download ZIP), décompressez-le, puis faites `cd` dans le dossier obtenu. Les commandes fonctionnent à l'identique dans PowerShell et dans cmd.
+
 Node.js LTS et Google Chrome sont installés via `winget` s'ils manquent (une confirmation UAC peut apparaître).
+
+Quand le script affiche « Terminé », fermez le terminal et redémarrez Bob.
 
 ## Ce que fait l'installation
 1. Vérifie ou installe Node.js >= 20 et Google Chrome.
