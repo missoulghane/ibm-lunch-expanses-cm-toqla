@@ -5,6 +5,12 @@ Deux skills Bob :
 - `ibm-expenses-lunch` : télécharge les justificatifs de repas du mois (Toqla) en PDF, avec un récapitulatif Excel.
 - `ibm-expenses-concur` : crée dans SAP Concur la note de frais « Frais Dejeuner <Mois> <AAAA> » et y charge les PDF. La note reste en brouillon.
 
+## Prérequis
+
+- Avoir **créé au préalable son compte Toqla** (https://app.toqla.fr) et pouvoir s'y connecter : les scripts ne créent pas de compte et ne demandent jamais vos identifiants.
+- Avoir **Google Chrome installé** sur son poste : les scripts pilotent ce Chrome. S'il est absent, le script d'installation tente de l'installer, mais il vaut mieux l'installer soi-même au préalable.
+- Pour Concur : avoir accès à w3 Travel & Expense avec son w3id.
+
 ## Installation
 
 L'installation se lance depuis un terminal (macOS) ou une invite de commandes / PowerShell (Windows). Les commandes ci-dessous se tapent donc dans cette fenêtre, pas dans Bob.
